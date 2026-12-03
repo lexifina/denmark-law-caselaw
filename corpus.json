@@ -1,0 +1,11 @@
+{
+  "path": "denmark/national/caselaw",
+  "name": "Denmark: case law",
+  "language": "da",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "dk/national/caselaw",
+  "coverage": "5,417 cases of the Danish courts from Domsdatabasen, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

@@ -1,0 +1,1 @@
+Built by Lexifina's dkcaselaw scripts: fetch.py lists every case in Domsdatabasen (domsdatabasen.dk/webapi/api/Case/advanced) and reads each decision document (/webapi/api/Case/document/<id>), oldest first; build.py writes one file and one commit per case in decision-date order and leaves out protected cases.
